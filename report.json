@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:23:23.912009+08:00",
+  "generated_at": "2026-12-06T14:09:12.349393+08:00",
   "market_signature": "70136fde702e5038af0e",
   "freshness": "fresh",
   "last_error": null,
@@ -81,9 +81,9 @@
           "c_stagnant_days": 0,
           "base_score_factor": 1.0,
           "is_new": false,
-          "previous_tier": "S",
-          "tier_change": "down",
-          "lifecycle_status": "自然降級"
+          "previous_tier": "A",
+          "tier_change": "same",
+          "lifecycle_status": "持穩"
         },
         {
           "code": "3605",
@@ -128,9 +128,9 @@
           "c_stagnant_days": 0,
           "base_score_factor": 0.55,
           "is_new": false,
-          "previous_tier": "S",
-          "tier_change": "down",
-          "lifecycle_status": "自然降級"
+          "previous_tier": "A",
+          "tier_change": "same",
+          "lifecycle_status": "持穩"
         },
         {
           "code": "8996",
@@ -186,9 +186,9 @@
           "c_stagnant_days": 0,
           "base_score_factor": 1.0,
           "is_new": false,
-          "previous_tier": "S",
-          "tier_change": "down",
-          "lifecycle_status": "自然降級"
+          "previous_tier": "A",
+          "tier_change": "same",
+          "lifecycle_status": "持穩"
         },
         {
           "code": "3518",
@@ -243,9 +243,9 @@
           "c_stagnant_days": 0,
           "base_score_factor": 0.85,
           "is_new": false,
-          "previous_tier": "S",
-          "tier_change": "down",
-          "lifecycle_status": "自然降級"
+          "previous_tier": "A",
+          "tier_change": "same",
+          "lifecycle_status": "持穩"
         },
         {
           "code": "3037",
@@ -299,9 +299,9 @@
           "c_stagnant_days": 0,
           "base_score_factor": 1.0,
           "is_new": false,
-          "previous_tier": "A",
-          "tier_change": "down",
-          "lifecycle_status": "自然降級"
+          "previous_tier": "B",
+          "tier_change": "same",
+          "lifecycle_status": "持穩"
         },
         {
           "code": "6426",
@@ -358,9 +358,9 @@
           "c_stagnant_days": 1,
           "base_score_factor": 1.0,
           "is_new": false,
-          "previous_tier": "B",
+          "previous_tier": "C",
           "tier_change": "down",
-          "lifecycle_status": "自然降級"
+          "lifecycle_status": "C 觀察 1/5"
         },
         {
           "code": "6669",
@@ -473,7 +473,7 @@
           "c_stagnant_days": 0,
           "base_score_factor": 1.0,
           "is_new": false,
-          "previous_tier": "A",
+          "previous_tier": "B",
           "tier_change": "down",
           "lifecycle_status": "自然降級"
         },
@@ -752,9 +752,9 @@
           "c_stagnant_days": 1,
           "base_score_factor": 1.0,
           "is_new": false,
-          "previous_tier": "B",
+          "previous_tier": "C",
           "tier_change": "down",
-          "lifecycle_status": "自然降級"
+          "lifecycle_status": "C 觀察 1/5"
         },
         {
           "code": "2059",
@@ -806,7 +806,7 @@
       "tier": 1,
       "active_breadth": 5,
       "cooling_count": 9,
-      "lifecycle": "退潮",
+      "lifecycle": "成熟",
       "previous_tier": 1,
       "tier_change": "same"
     },
@@ -877,9 +877,9 @@
           "c_stagnant_days": 0,
           "base_score_factor": 1.0,
           "is_new": false,
-          "previous_tier": "S",
-          "tier_change": "down",
-          "lifecycle_status": "自然降級"
+          "previous_tier": "A",
+          "tier_change": "same",
+          "lifecycle_status": "持穩"
         },
         {
           "code": "2464",
@@ -994,9 +994,9 @@
           "c_stagnant_days": 1,
           "base_score_factor": 1.0,
           "is_new": false,
-          "previous_tier": "B",
+          "previous_tier": "C",
           "tier_change": "down",
-          "lifecycle_status": "自然降級"
+          "lifecycle_status": "C 觀察 1/5"
         },
         {
           "code": "3167",
@@ -1052,15 +1052,15 @@
           "c_stagnant_days": 1,
           "base_score_factor": 1.0,
           "is_new": false,
-          "previous_tier": "B",
+          "previous_tier": "C",
           "tier_change": "down",
-          "lifecycle_status": "自然降級"
+          "lifecycle_status": "C 觀察 1/5"
         }
       ],
       "tier": 2,
       "active_breadth": 2,
       "cooling_count": 2,
-      "lifecycle": "退潮",
+      "lifecycle": "成熟",
       "previous_tier": 2,
       "tier_change": "same"
     },
@@ -1128,17 +1128,17 @@
           "c_stagnant_days": 0,
           "base_score_factor": 0.85,
           "is_new": false,
-          "previous_tier": "B",
-          "tier_change": "up",
-          "lifecycle_status": "升級"
+          "previous_tier": "S",
+          "tier_change": "same",
+          "lifecycle_status": "持穩"
         }
       ],
       "tier": 3,
       "active_breadth": 1,
       "cooling_count": 0,
-      "lifecycle": "擴散",
-      "previous_tier": 5,
-      "tier_change": "up"
+      "lifecycle": "成熟",
+      "previous_tier": 3,
+      "tier_change": "same"
     },
     {
       "name": "光電 / 電子零組件",
@@ -1330,9 +1330,9 @@
           "c_stagnant_days": 0,
           "base_score_factor": 1.0,
           "is_new": false,
-          "previous_tier": "C",
-          "tier_change": "returning",
-          "lifecycle_status": "回溫"
+          "previous_tier": "B",
+          "tier_change": "same",
+          "lifecycle_status": "持穩"
         },
         {
           "code": "3661",
@@ -1393,9 +1393,9 @@
       "tier": 5,
       "active_breadth": 1,
       "cooling_count": 1,
-      "lifecycle": "擴散",
-      "previous_tier": 7,
-      "tier_change": "up"
+      "lifecycle": "成熟",
+      "previous_tier": 5,
+      "tier_change": "same"
     },
     {
       "name": "PCB / 高階材料",
@@ -1458,17 +1458,17 @@
           "c_stagnant_days": 0,
           "base_score_factor": 1.0,
           "is_new": false,
-          "previous_tier": "A",
-          "tier_change": "down",
-          "lifecycle_status": "自然降級"
+          "previous_tier": "B",
+          "tier_change": "same",
+          "lifecycle_status": "持穩"
         }
       ],
       "tier": 6,
       "active_breadth": 1,
       "cooling_count": 0,
-      "lifecycle": "退潮",
-      "previous_tier": 3,
-      "tier_change": "down"
+      "lifecycle": "成熟",
+      "previous_tier": 6,
+      "tier_change": "same"
     },
     {
       "name": "記憶體 / IC 設計",
@@ -1600,8 +1600,8 @@
       "provisional_count": 0,
       "early_cluster_count": 0,
       "lifecycle": "退潮",
-      "previous_tier": 8,
-      "tier_change": "up",
+      "previous_tier": 7,
+      "tier_change": "same",
       "tier": 7
     },
     {
@@ -1673,8 +1673,8 @@
       "provisional_count": 0,
       "early_cluster_count": 0,
       "lifecycle": "退潮",
-      "previous_tier": 9,
-      "tier_change": "up",
+      "previous_tier": 8,
+      "tier_change": "same",
       "tier": 8
     },
     {
@@ -1748,8 +1748,8 @@
       "provisional_count": 1,
       "early_cluster_count": 0,
       "lifecycle": "退潮",
-      "previous_tier": 10,
-      "tier_change": "up",
+      "previous_tier": 9,
+      "tier_change": "same",
       "tier": 9
     },
     {
@@ -1823,8 +1823,8 @@
       "provisional_count": 1,
       "early_cluster_count": 0,
       "lifecycle": "退潮",
-      "previous_tier": 11,
-      "tier_change": "up",
+      "previous_tier": 10,
+      "tier_change": "same",
       "tier": 10
     },
     {
@@ -1880,9 +1880,9 @@
           "c_stagnant_days": 1,
           "base_score_factor": 0.85,
           "is_new": false,
-          "previous_tier": "B",
+          "previous_tier": "C",
           "tier_change": "down",
-          "lifecycle_status": "自然降級"
+          "lifecycle_status": "C 觀察 1/5"
         }
       ],
       "mapping_basis": [
@@ -1896,8 +1896,8 @@
       "provisional_count": 1,
       "early_cluster_count": 0,
       "lifecycle": "退潮",
-      "previous_tier": 6,
-      "tier_change": "down",
+      "previous_tier": 11,
+      "tier_change": "same",
       "tier": 11
     },
     {
@@ -2106,9 +2106,9 @@
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "A",
-      "tier_change": "up",
-      "lifecycle_status": "升級"
+      "previous_tier": "S",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "6614",
@@ -2145,9 +2145,9 @@
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
-      "tier_change": "up",
-      "lifecycle_status": "升級"
+      "previous_tier": "S",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "6272",
@@ -2297,10 +2297,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "S",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "6416",
@@ -2335,10 +2335,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "S",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "1416",
@@ -2372,10 +2372,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "S",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "3029",
@@ -2411,10 +2411,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "A",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "2312",
@@ -2449,10 +2449,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "A",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "7768",
@@ -2487,10 +2487,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "A",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "6919",
@@ -2525,10 +2525,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "A",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "6112",
@@ -2564,9 +2564,9 @@
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "C",
-      "tier_change": "returning",
-      "lifecycle_status": "回溫"
+      "previous_tier": "A",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "3419",
@@ -2600,10 +2600,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "A",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "3356",
@@ -2636,10 +2636,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "A",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "6901",
@@ -2671,82 +2671,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
-    },
-    {
-      "code": "2355",
-      "name": "敬鵬",
-      "windows": [
-        "4d",
-        "5d",
-        "10d",
-        "20d"
-      ],
-      "appearances": 4,
-      "effective_appearances": 2.8,
-      "continuity": 4,
-      "avg_rank": 23.2,
-      "avg_rank_percentile": 45.5,
-      "signal_score": 1.95,
-      "avg_gain_pct": 36.03,
-      "latest_window": "4d",
-      "theme_basis": "待產品推論",
-      "theme_confidence": "未映射",
-      "product_label": null,
-      "is_provisional": false,
-      "score_factor": 0.0,
-      "llm_review": null,
-      "tier": "A",
-      "review_priority": "P2／依動能排程覆核",
-      "review_status": "等待 LLM 研究",
-      "raw_tier": "B",
-      "is_active": true,
-      "miss_streak": 0,
-      "c_stagnant_days": 0,
-      "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "S",
-      "tier_change": "down",
-      "lifecycle_status": "自然降級"
-    },
-    {
-      "code": "2367",
-      "name": "燿華",
-      "windows": [
-        "4d",
-        "5d",
-        "10d",
-        "20d"
-      ],
-      "appearances": 4,
-      "effective_appearances": 2.8,
-      "continuity": 4,
-      "avg_rank": 27.0,
-      "avg_rank_percentile": 53.3,
-      "signal_score": 1.73,
-      "avg_gain_pct": 28.26,
-      "latest_window": "4d",
-      "theme_basis": "待產品推論",
-      "theme_confidence": "未映射",
-      "product_label": null,
-      "is_provisional": false,
-      "score_factor": 0.0,
-      "llm_review": null,
-      "tier": "A",
-      "review_priority": "P2／依動能排程覆核",
-      "review_status": "等待 LLM 研究",
-      "raw_tier": "B",
-      "is_active": true,
-      "miss_streak": 0,
-      "c_stagnant_days": 0,
-      "base_score_factor": 0.0,
-      "is_new": false,
-      "previous_tier": "S",
-      "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "previous_tier": "A",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "4919",
@@ -2782,10 +2710,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "B",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "6834",
@@ -2857,10 +2785,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "B",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "5203",
@@ -2893,10 +2821,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "B",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "2380",
@@ -2928,10 +2856,46 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "B",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
+    },
+    {
+      "code": "2355",
+      "name": "敬鵬",
+      "windows": [
+        "4d",
+        "5d",
+        "10d",
+        "20d"
+      ],
+      "appearances": 4,
+      "effective_appearances": 2.8,
+      "continuity": 4,
+      "avg_rank": 23.2,
+      "avg_rank_percentile": 45.5,
+      "signal_score": 1.95,
+      "avg_gain_pct": 36.03,
+      "latest_window": "4d",
+      "theme_basis": "待產品推論",
+      "theme_confidence": "未映射",
+      "product_label": null,
+      "is_provisional": false,
+      "score_factor": 0.0,
+      "llm_review": null,
+      "tier": "B",
+      "review_priority": "P2／依動能排程覆核",
+      "review_status": "等待 LLM 研究",
+      "raw_tier": "B",
+      "is_active": true,
+      "miss_streak": 0,
+      "c_stagnant_days": 0,
+      "base_score_factor": 0.0,
+      "is_new": false,
+      "previous_tier": "A",
+      "tier_change": "down",
+      "lifecycle_status": "自然降級"
     },
     {
       "code": "2485",
@@ -2965,9 +2929,9 @@
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "A",
-      "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "previous_tier": "B",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "3051",
@@ -2999,10 +2963,46 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "B",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
+    },
+    {
+      "code": "2367",
+      "name": "燿華",
+      "windows": [
+        "4d",
+        "5d",
+        "10d",
+        "20d"
+      ],
+      "appearances": 4,
+      "effective_appearances": 2.8,
+      "continuity": 4,
+      "avg_rank": 27.0,
+      "avg_rank_percentile": 53.3,
+      "signal_score": 1.73,
+      "avg_gain_pct": 28.26,
+      "latest_window": "4d",
+      "theme_basis": "待產品推論",
+      "theme_confidence": "未映射",
+      "product_label": null,
+      "is_provisional": false,
+      "score_factor": 0.0,
+      "llm_review": null,
+      "tier": "B",
+      "review_priority": "P2／依動能排程覆核",
+      "review_status": "等待 LLM 研究",
+      "raw_tier": "B",
+      "is_active": true,
+      "miss_streak": 0,
+      "c_stagnant_days": 0,
+      "base_score_factor": 0.0,
+      "is_new": false,
+      "previous_tier": "A",
+      "tier_change": "down",
+      "lifecycle_status": "自然降級"
     },
     {
       "code": "7827",
@@ -3069,10 +3069,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "B",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "3593",
@@ -3104,10 +3104,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "B",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "3714",
@@ -3139,10 +3139,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "B",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "7812",
@@ -3208,9 +3208,9 @@
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "A",
-      "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "previous_tier": "B",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "2314",
@@ -3241,10 +3241,10 @@
       "miss_streak": 0,
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
-      "is_new": true,
-      "previous_tier": null,
-      "tier_change": "new",
-      "lifecycle_status": "新進"
+      "is_new": false,
+      "previous_tier": "B",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "6412",
@@ -3314,7 +3314,7 @@
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "A",
+      "previous_tier": "B",
       "tier_change": "down",
       "lifecycle_status": "自然降級"
     },
@@ -3351,7 +3351,7 @@
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "A",
+      "previous_tier": "B",
       "tier_change": "down",
       "lifecycle_status": "自然降級"
     },
@@ -3387,7 +3387,7 @@
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "A",
+      "previous_tier": "B",
       "tier_change": "down",
       "lifecycle_status": "自然降級"
     },
@@ -3422,7 +3422,7 @@
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "A",
+      "previous_tier": "B",
       "tier_change": "down",
       "lifecycle_status": "自然降級"
     },
@@ -3457,7 +3457,7 @@
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "A",
+      "previous_tier": "B",
       "tier_change": "down",
       "lifecycle_status": "自然降級"
     },
@@ -3682,9 +3682,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "3008",
@@ -3756,9 +3756,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "6271",
@@ -3870,9 +3870,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "4562",
@@ -3907,9 +3907,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "3532",
@@ -3982,9 +3982,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "3149",
@@ -4662,9 +4662,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "1456",
@@ -4799,9 +4799,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "2072",
@@ -4833,9 +4833,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "2597",
@@ -4971,9 +4971,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "6108",
@@ -5006,9 +5006,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "6906",
@@ -5040,9 +5040,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "2236",
@@ -5074,9 +5074,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "2316",
@@ -5109,9 +5109,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "2466",
@@ -5143,9 +5143,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "6902",
@@ -5177,9 +5177,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "2345",
@@ -5313,9 +5313,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "6672",
@@ -5381,9 +5381,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     },
     {
       "code": "9136",
@@ -5415,9 +5415,9 @@
       "c_stagnant_days": 1,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "B",
+      "previous_tier": "C",
       "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "lifecycle_status": "C 觀察 1/5"
     }
   ],
   "review_summary": {
@@ -5425,94 +5425,13 @@
     "reviewed": 0,
     "source_verified": 0
   },
-  "new_trading_session": true,
-  "exited_stocks": [
-    {
-      "code": "1341",
-      "name": "富林-KY",
-      "previous_tier": "C",
-      "theme": null,
-      "c_stagnant_days": 6,
-      "reason": "Tier C 已完整觀察 5 個交易日仍未轉強"
-    },
-    {
-      "code": "2231",
-      "name": "為升",
-      "previous_tier": "C",
-      "theme": null,
-      "c_stagnant_days": 6,
-      "reason": "Tier C 已完整觀察 5 個交易日仍未轉強"
-    },
-    {
-      "code": "2305",
-      "name": "全友",
-      "previous_tier": "C",
-      "theme": null,
-      "c_stagnant_days": 6,
-      "reason": "Tier C 已完整觀察 5 個交易日仍未轉強"
-    },
-    {
-      "code": "2424",
-      "name": "隴華",
-      "previous_tier": "C",
-      "theme": null,
-      "c_stagnant_days": 6,
-      "reason": "Tier C 已完整觀察 5 個交易日仍未轉強"
-    },
-    {
-      "code": "3030",
-      "name": "德律",
-      "previous_tier": "C",
-      "theme": null,
-      "c_stagnant_days": 6,
-      "reason": "Tier C 已完整觀察 5 個交易日仍未轉強"
-    },
-    {
-      "code": "4566",
-      "name": "時碩工業",
-      "previous_tier": "C",
-      "theme": "AI 基礎建設 / 高速傳輸",
-      "c_stagnant_days": 6,
-      "reason": "Tier C 已完整觀察 5 個交易日仍未轉強"
-    },
-    {
-      "code": "6139",
-      "name": "亞翔",
-      "previous_tier": "C",
-      "theme": null,
-      "c_stagnant_days": 6,
-      "reason": "Tier C 已完整觀察 5 個交易日仍未轉強"
-    },
-    {
-      "code": "6957",
-      "name": "裕慶-KY",
-      "previous_tier": "C",
-      "theme": null,
-      "c_stagnant_days": 6,
-      "reason": "Tier C 已完整觀察 5 個交易日仍未轉強"
-    },
-    {
-      "code": "7722",
-      "name": "LINEPAY",
-      "previous_tier": "C",
-      "theme": "電商 / 數位支付",
-      "c_stagnant_days": 6,
-      "reason": "Tier C 已完整觀察 5 個交易日仍未轉強"
-    },
-    {
-      "code": "7736",
-      "name": "虎山",
-      "previous_tier": "C",
-      "theme": null,
-      "c_stagnant_days": 6,
-      "reason": "Tier C 已完整觀察 5 個交易日仍未轉強"
-    }
-  ],
+  "new_trading_session": false,
+  "exited_stocks": [],
   "lifecycle_summary": {
     "launching": 0,
-    "expanding": 2,
-    "mature": 1,
-    "cooling": 10,
-    "exited": 10
+    "expanding": 0,
+    "mature": 6,
+    "cooling": 7,
+    "exited": 0
   }
 }
