@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:09:12.349393+08:00",
+  "generated_at": "2026-12-07T14:37:42.668717+08:00",
   "market_signature": "70136fde702e5038af0e",
   "freshness": "fresh",
   "last_error": null,
@@ -2893,9 +2893,9 @@
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "A",
-      "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "previous_tier": "B",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "2485",
@@ -3000,9 +3000,9 @@
       "c_stagnant_days": 0,
       "base_score_factor": 0.0,
       "is_new": false,
-      "previous_tier": "A",
-      "tier_change": "down",
-      "lifecycle_status": "自然降級"
+      "previous_tier": "B",
+      "tier_change": "same",
+      "lifecycle_status": "持穩"
     },
     {
       "code": "7827",
