@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-12-16T02:38:50.175910+08:00",
   "market_signature": "f37c19190c8eca6f979c",
-  "freshness": "fresh",
-  "last_error": null,
+  "freshness": "stale",
+  "last_error": "The read operation timed out",
   "source_urls": {
     "1d": "https://fubon-ebrokerdj.fbs.com.tw/z/zg/zg_A_0_1.djhtm",
     "2d": "https://fubon-ebrokerdj.fbs.com.tw/z/zg/zg_A_0_2.djhtm",
