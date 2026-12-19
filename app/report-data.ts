@@ -2,8 +2,8 @@
 export const report = {
   "generated_at": "2026-12-18T12:13:49.229041+08:00",
   "market_signature": "aa3834357c8de71392e7",
-  "freshness": "fresh",
-  "last_error": null,
+  "freshness": "stale",
+  "last_error": "The read operation timed out",
   "source_urls": {
     "1d": "https://fubon-ebrokerdj.fbs.com.tw/z/zg/zg_A_0_1.djhtm",
     "2d": "https://fubon-ebrokerdj.fbs.com.tw/z/zg/zg_A_0_2.djhtm",
